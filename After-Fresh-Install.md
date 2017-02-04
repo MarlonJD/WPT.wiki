@@ -1,6 +1,6 @@
-sudo add-apt-repository ppa:yannubuntu/boot-repair
-sudo apt-get update
-sudo apt-get install -y boot-repair && boot-repair
+`sudo add-apt-repository ppa:yannubuntu/boot-repair`
+`sudo apt-get update`
+`sudo apt-get install -y boot-repair && boot-repair`
 
 sudo add-apt-repository ppa:danielrichter2007/grub-customizer
 sudo apt-get update
