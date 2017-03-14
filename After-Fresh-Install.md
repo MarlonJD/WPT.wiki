@@ -27,3 +27,4 @@
 * sudo apt-get install code
 * sudo apt install git
 * sudo add-apt-repository ppa:graphics-drivers/ppa && sudo apt update
+* sudo apt install nvidia-378
