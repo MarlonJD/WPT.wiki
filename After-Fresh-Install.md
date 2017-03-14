@@ -26,3 +26,4 @@
 * sudo apt-get update
 * sudo apt-get install code
 * sudo apt install git
+* sudo add-apt-repository ppa:graphics-drivers/ppa && sudo apt update
