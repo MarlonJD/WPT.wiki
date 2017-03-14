@@ -25,4 +25,4 @@
 * sudo sh -c 'echo "deb [arch=amd64] http://packages.microsoft.com/repos/vscode stable main" > /etc/apt/sources.list.d/vscode.list'
 * sudo apt-get update
 * sudo apt-get install code
-
+* sudo apt install git
